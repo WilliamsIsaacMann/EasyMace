@@ -15,6 +15,8 @@ jobs:
       matrix:
         include:
           - { variant: 1.21.1-fabric, java: '21', gradle: '8.10.2', artifact: easymace-1.21.1-fabric }
+          - { variant: 1.21.4-fabric, java: '21', gradle: '9.5.0', artifact: easymace-1.21.4-fabric }
+          - { variant: 1.21.8-fabric, java: '21', gradle: '9.5.0', artifact: easymace-1.21.8-fabric }
           - { variant: 1.21.11-fabric, java: '21', gradle: '9.5.0', artifact: easymace-1.21.11-fabric }
           - { variant: 26.3-fabric, java: '25', gradle: '9.5.1', artifact: easymace-26.3-fabric }
     steps:
