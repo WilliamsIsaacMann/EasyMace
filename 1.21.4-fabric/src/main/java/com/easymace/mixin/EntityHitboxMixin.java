@@ -3,7 +3,7 @@ package com.easymace.mixin;
 import com.easymace.config.EasyMaceConfig;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -34,7 +34,7 @@ public class EntityHitboxMixin {
         if (self instanceof Player pe && pe.getUUID().equals(mc.player.getUUID())) return;
 
         if (!cfg.hitboxAllEntities) {
-            Identifier typeId = BuiltInRegistries.ENTITY_TYPE.getKey(self.getType());
+            ResourceLocation typeId = BuiltInRegistries.ENTITY_TYPE.getKey(self.getType());
             if (typeId == null || !cfg.hitboxEntities.contains(typeId.toString())) return;
         }
 
